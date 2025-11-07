@@ -1,0 +1,16 @@
+.edit-form {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+}
+
+.edit-button {
+    background-color: blueviolet;
+    border-color: blueviolet;
+}
+
+.edit-button:hover,
+.edit-button:focus {
+    background-color: rgb(178, 100, 252) !important;
+    border-color: rgb(178, 100, 252);
+}
