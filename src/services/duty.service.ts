@@ -1,7 +1,7 @@
 import type { DutyDto } from "../dtos/duty.dto";
 import type { DutyFormDto } from "../dtos/dutyForm.dto";
 
-const apiUrl = "http://localhost:3000"
+const apiUrl = import.meta.env.VITE_API_URL;
 
 export async function getDuties(): Promise<DutyDto[]> {
     const data = await fetch(`${apiUrl}/duty/getDuties`)

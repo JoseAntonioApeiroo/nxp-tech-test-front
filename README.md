@@ -12,7 +12,13 @@ Go to the conned project folder and execute the dependencies install command.
 npm install
 ```
 
-With the install of the dependencies you can be able to run the project with the next command.
+Create a file called .env on the project root folder with all the variables (this data is an example, use your own values for each variable).
+
+```env
+VITE_API_URL=http://localhost:3000
+```
+
+To run the app use this command.
 
 ```bash
 npm run dev
